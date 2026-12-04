@@ -1,4 +1,4 @@
-Hello! I'm Rhea (れあ), a first-year graduate student in Machine Learning @ [American University of Sharjah](https://aus.edu).
+Hello! I'm Rhea (れあ), a graduate student in Machine Learning @ [American University of Sharjah](https://aus.edu).
 
 My interests include: (1) Ambient AI for Healthcare, (2) Adversarial Machine Learning, and (3) Hardware-optimized ML models. Previously, I did my Bachelor's in Computer Science and Engineering, minoring in Computational Intelligence.
 
